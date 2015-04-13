@@ -435,3 +435,6 @@ Reference
 [Magento Cheat Sheets](http://ng9design.com/ecommerce-tutorials/magento-tutorials/magento-cheat-sheet/)
 
 [Magento Cheat Sheets](http://www.richdynamix.com/mcheat)
+
+[Magento Events Cheat Sheet
+(1.8)](https://www.nicksays.co.uk/magento-events-cheat-sheet-1-8/)
